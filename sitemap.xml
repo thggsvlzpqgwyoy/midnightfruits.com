@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://midnightfruits.com/</loc>
+    <lastmod>2025-12-16T22:41:55.399Z</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://midnightfruits.com/"/>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://midnightfruits.com/"/>
+  </url>
+  <url>
+    <loc>https://midnightfruits.com/terms/</loc>
+    <lastmod>2025-12-16T22:41:55.399Z</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://midnightfruits.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://midnightfruits.com/terms/"/>
+  </url>
+  <url>
+    <loc>https://midnightfruits.com/responsible/</loc>
+    <lastmod>2025-12-16T22:41:55.399Z</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://midnightfruits.com/responsible/"/>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://midnightfruits.com/responsible/"/>
+  </url>
+  <url>
+    <loc>https://midnightfruits.com/privacy/</loc>
+    <lastmod>2025-12-16T22:41:55.399Z</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://midnightfruits.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://midnightfruits.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://midnightfruits.com/demo/</loc>
+    <lastmod>2025-12-16T22:41:55.399Z</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://midnightfruits.com/demo/"/>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://midnightfruits.com/demo/"/>
+  </url>
+  <url>
+    <loc>https://midnightfruits.com/cookie/</loc>
+    <lastmod>2025-12-16T22:41:55.399Z</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://midnightfruits.com/cookie/"/>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://midnightfruits.com/cookie/"/>
+  </url>
+  <url>
+    <loc>https://midnightfruits.com/bonus/</loc>
+    <lastmod>2025-12-16T22:41:55.399Z</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://midnightfruits.com/bonus/"/>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://midnightfruits.com/bonus/"/>
+  </url>
+  <url>
+    <loc>https://midnightfruits.com/about/</loc>
+    <lastmod>2025-12-16T22:41:55.399Z</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://midnightfruits.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://midnightfruits.com/about/"/>
+  </url>
+</urlset>

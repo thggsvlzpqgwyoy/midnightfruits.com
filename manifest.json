@@ -1,0 +1,19 @@
+{
+    "name": "Midnight Fruits 81 Online | Hraj leg\u00e1ln\u011b v \u010cR dnes",
+    "short_name": "Midnight Fruits",
+    "start_url": ".",
+    "display": "standalone",
+    "description": "Midnight Fruits 81 Online leg\u00e1ln\u011b v \u010cesk\u00e9 republice | poznej hru, funkce a u\u017eij si bezpe\u010dnou z\u00e1bavu online",
+    "icons": [
+        {
+            "src": "images/fav.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "images/fav.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
